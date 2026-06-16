@@ -1,15 +1,15 @@
-# Hi, I'm Phorn Chamroeun 👋
+# Hi 👋 I'm Phorn Chamroeun
 
-## IT Support | Web Developer
+💻 IT Support & Web Developer
 
-📍 Cambodia
-💻 HTML, CSS, JavaScript, PHP,Laravel,React.js,TypeScript,Node.js,Express.js, MySQL
-🖥 IT Support & Web Deverloper
+## Skills
+- HTML
+- CSS
+- JavaScript
+- PHP
+- MySQL
+- Laravel
 
-### Skills
-- IT Support
-- Web Development
-- Network Troubleshooting
-
-### Contact
-📧 youneed257@gmil.com
+## Contact
+📧 youneed257@gmail.com
+🌐 https://github.com/youneed257-web
