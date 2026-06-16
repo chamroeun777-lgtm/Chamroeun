@@ -9,7 +9,7 @@
 - React.js
 - Node.js
 - Express.js
-- Mogodb
+- Mongodb
 - typeScript
 - PHP
 - MySQL
