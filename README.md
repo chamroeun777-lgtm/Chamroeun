@@ -6,6 +6,11 @@
 - HTML
 - CSS
 - JavaScript
+- React.js
+- Node.js
+- Express.js
+- Mogodb
+- typeScript
 - PHP
 - MySQL
 - Laravel
